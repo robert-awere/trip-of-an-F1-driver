@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#72a1b9"/><stop offset="1" stop-color="#d5ddd2"/></linearGradient>
+    <linearGradient id="road" x2="0" y2="1"><stop stop-color="#4b514e"/><stop offset="1" stop-color="#202624"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#a8c5ca"/><stop offset="1" stop-color="#516b6d"/></linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <circle cx="1180" cy="150" r="50" fill="#fff0c2" opacity=".85"/>
+  <path d="M0 380L140 290 260 370 390 260 520 370 660 300 790 370 940 270 1080 360 1240 250 1440 360V520H0Z" fill="#60765b"/>
+  <path d="M0 430L160 370 300 425 480 350 660 430 820 365 990 425 1190 345 1440 420V540H0Z" fill="#3e593f"/>
+  <path d="M655 360H785L1280 900H160Z" fill="url(#road)"/>
+  <path d="M655 360L160 900M785 360L1280 900" stroke="#edf0df" stroke-width="9"/>
+  <path d="M717 385L713 430M708 465L699 535M690 590L672 705M654 790L633 885" stroke="#e8ecdf" stroke-width="7" stroke-dasharray="42 35"/>
+  <g fill="#203d29"><path d="M160 390l35-110 35 110z"/><path d="M260 410l48-150 48 150z"/><path d="M1140 400l42-140 42 140z"/><path d="M1260 420l52-165 52 165z"/></g>
+  <g stroke="#171d1a" fill="none"><path d="M-40 255Q720 40 1480 255" stroke-width="38"/><path d="M720 165V570" stroke-width="25"/></g>
+  <path d="M0 900V650L285 540 480 630 720 570 960 630 1155 540 1440 650V900Z" fill="#111714"/>
+  <path d="M185 900L410 580 525 610 380 900M1060 900L915 610 1030 580 1255 900" fill="#c7e632"/>
+  <g fill="#0b0f0d"><ellipse cx="390" cy="625" rx="155" ry="125"/><ellipse cx="1050" cy="625" rx="155" ry="125"/></g>
+  <g><rect x="70" y="475" width="230" height="125" rx="16" fill="#111714"/><rect x="100" y="500" width="170" height="75" fill="url(#glass)"/><rect x="1140" y="475" width="230" height="125" rx="16" fill="#111714"/><rect x="1170" y="500" width="170" height="75" fill="url(#glass)"/></g>
+  <path d="M510 900L550 680Q720 580 890 680L930 900" fill="#151b18" stroke="#49534c" stroke-width="18"/>
+  <rect x="590" y="680" width="260" height="170" rx="18" fill="#07110e" stroke="#35433a" stroke-width="8"/>
+  <text x="665" y="805" fill="#dfff39" font-family="monospace" font-size="130" font-weight="700">8</text>
+  <text x="805" y="745" fill="#eef2e9" font-family="monospace" font-size="34" text-anchor="middle">321</text>
+  <text x="805" y="780" fill="#8b9a90" font-family="monospace" font-size="16" text-anchor="middle">KM/H</text>
+  <text x="805" y="820" fill="#dfff39" font-family="monospace" font-size="18" text-anchor="middle">DRS OPEN</text>
+  <g fill="#dfff39"><rect x="580" y="625" width="28" height="14"/><rect x="616" y="615" width="28" height="14"/><rect x="652" y="608" width="28" height="14"/><rect x="688" y="605" width="28" height="14"/><rect x="724" y="605" width="28" height="14"/></g>
+  <text x="48" y="70" fill="#eef2e9" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="4">TRIP OF AN F1 DRIVER</text>
+  <text x="48" y="100" fill="#dfff39" font-family="monospace" font-size="13" letter-spacing="3">FIVE MINUTES. ZERO ASSETS.</text>
+</svg>
