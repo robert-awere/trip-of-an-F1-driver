@@ -1,0 +1,25 @@
+{
+  "name": "trip-of-an-f1-driver",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A deterministic five-minute generative Formula onboard experience for WebGPU browsers.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "check": "node tools/check.mjs",
+    "shot": "node tools/shot.mjs",
+    "test:interaction": "node tools/interaction.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2",
+    "vite": "7.2.2",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "license": "MIT",
+  "builtBy": "Claude Fable"
+}
