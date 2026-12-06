@@ -1,0 +1,5 @@
+node_modules
+dist
+.world-check
+.film-frames
+.DS_Store
